@@ -1,5 +1,5 @@
 context:
-  version: "3.5.1"
+  version: "3.6.0"
   python_min: "3.11"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/apify-client/apify_client-${{ version }}.tar.gz
-  sha256: d215789365eddf271d2047dc85bb06540f2cbb80699731010d224e08c2b4e504
+  sha256: d7464f6d451828486e032d758f75d9c399acd35bb0cd59d591aa9c6f3e97dd90
 
 build:
   noarch: python
